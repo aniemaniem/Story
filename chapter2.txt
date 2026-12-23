@@ -1,1 +1,0 @@
-It is the 2nd file of some pratice on Git Bash. 
