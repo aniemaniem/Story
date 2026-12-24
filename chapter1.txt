@@ -1,1 +1,2 @@
 It is some practice on Git Bash.
+The file has been modified in the all_new branch.
